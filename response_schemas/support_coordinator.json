@@ -1,0 +1,40 @@
+{
+  "agent_name": "Support Coordinator",
+  "agent_id": "699abbd87984fa1c3c499210",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "response_type": {
+      "type": "string",
+      "enum": ["answer", "escalation", "clarification"],
+      "description": "Type of response"
+    },
+    "answer": {
+      "type": "string",
+      "description": "The answer or response to the customer"
+    },
+    "sources": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Source references if answering from KB"
+    },
+    "ticket_info": {
+      "type": "object",
+      "properties": {
+        "ticket_id": { "type": "string" },
+        "subject": { "type": "string" },
+        "priority": { "type": "string" },
+        "category": { "type": "string" },
+        "status": { "type": "string" }
+      },
+      "required": ["ticket_id", "subject", "priority", "category", "status"],
+      "additionalProperties": false,
+      "description": "Ticket details if escalated"
+    },
+    "needs_followup": {
+      "type": "boolean",
+      "description": "Whether further follow-up is needed"
+    }
+  }
+}

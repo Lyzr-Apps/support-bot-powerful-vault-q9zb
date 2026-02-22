@@ -1,0 +1,38 @@
+{
+  "agent_name": "Support Coordinator",
+  "agent_id": "699abbd87984fa1c3c499210",
+  "description": "Coordinates between knowledge retrieval and ticket creation sub-agents, routes customer queries, decides escalation, and aggregates responses",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response_type": "string",
+    "answer": "string",
+    "sources": [
+      "string"
+    ],
+    "ticket_info": {
+      "ticket_id": "string",
+      "subject": "string",
+      "priority": "string",
+      "category": "string",
+      "status": "string"
+    },
+    "needs_followup": "boolean"
+  },
+  "example_response": {
+    "response_type": "Type of response",
+    "answer": "The answer or response to the customer",
+    "sources": [
+      "sample string"
+    ],
+    "ticket_info": {
+      "ticket_id": "sample string",
+      "subject": "sample string",
+      "priority": "sample string",
+      "category": "sample string",
+      "status": "sample string"
+    },
+    "needs_followup": false
+  }
+}

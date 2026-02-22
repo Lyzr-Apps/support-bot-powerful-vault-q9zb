@@ -1,0 +1,25 @@
+{
+  "agents": {
+    "support_coordinator": {
+      "agent_id": "699abbd87984fa1c3c499210",
+      "name": "Support Coordinator",
+      "type": "manager"
+    },
+    "kb_agent": {
+      "agent_id": "699abba840a6251d913b49e8",
+      "name": "Knowledge Base Agent",
+      "type": "sub-agent",
+      "has_kb": true,
+      "rag_id": "699abb94e12ce1682031350e"
+    },
+    "ticket_agent": {
+      "agent_id": "699abbc3011793ee2a7c1b95",
+      "name": "Ticket Creation Agent",
+      "type": "sub-agent"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "699abb94e12ce1682031350e",
+    "name": "customer_support_kb"
+  }
+}

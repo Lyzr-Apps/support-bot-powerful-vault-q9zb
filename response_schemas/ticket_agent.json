@@ -1,0 +1,34 @@
+{
+  "agent_name": "Ticket Creation Agent",
+  "agent_id": "699abbc3011793ee2a7c1b95",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "ticket_id": {
+      "type": "string",
+      "description": "The HubSpot ticket ID"
+    },
+    "subject": {
+      "type": "string",
+      "description": "Ticket subject line"
+    },
+    "priority": {
+      "type": "string",
+      "enum": ["LOW", "MEDIUM", "HIGH", "URGENT"],
+      "description": "Ticket priority"
+    },
+    "category": {
+      "type": "string",
+      "description": "Issue category"
+    },
+    "status": {
+      "type": "string",
+      "description": "Ticket creation status"
+    },
+    "message": {
+      "type": "string",
+      "description": "Confirmation message for the customer"
+    }
+  }
+}

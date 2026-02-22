@@ -1,0 +1,27 @@
+{
+  "agent_name": "Knowledge Base Agent",
+  "agent_id": "699abba840a6251d913b49e8",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "answer": {
+      "type": "string",
+      "description": "The answer to the customer's query"
+    },
+    "sources": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "List of source documents/articles used"
+    },
+    "confidence": {
+      "type": "string",
+      "enum": ["high", "medium", "low", "not_found"],
+      "description": "Confidence level in the answer"
+    },
+    "needs_escalation": {
+      "type": "boolean",
+      "description": "Whether this query needs human escalation"
+    }
+  }
+}
